@@ -1,0 +1,36 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ícone de coração com batimento -->
+  <path d="M25 15C25 10.5817 28.5817 7 33 7C35.7614 7 38.2386 8.23858 40 10.2386C41.7614 8.23858 44.2386 7 47 7C51.4183 7 55 10.5817 55 15C55 23 40 35 40 35C40 35 25 23 25 15Z" fill="url(#gradient1)"/>
+  
+  <!-- Folha (símbolo de vida/saúde) -->
+  <path d="M15 25C15 25 12 18 12 13C12 8 15 5 20 5C22 5 24 6 25 8C25 8 23 15 20 20C17 25 15 25 15 25Z" fill="url(#gradient2)"/>
+  
+  <!-- Haltere estilizado -->
+  <circle cx="50" cy="45" r="3" fill="url(#gradient3)"/>
+  <rect x="48" y="42" width="14" height="6" rx="1" fill="url(#gradient3)"/>
+  <circle cx="60" cy="45" r="3" fill="url(#gradient3)"/>
+  
+  <!-- Texto VitaFit -->
+  <text x="70" y="35" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="url(#gradient4)">VitaFit</text>
+  <text x="70" y="50" font-family="Arial, sans-serif" font-size="10" fill="#10b981" letter-spacing="2">TRANSFORME-SE</text>
+  
+  <!-- Gradientes -->
+  <defs>
+    <linearGradient id="gradient1" x1="25" y1="7" x2="55" y2="35" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="gradient2" x1="12" y1="5" x2="25" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="gradient3" x1="48" y1="42" x2="62" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="gradient4" x1="70" y1="10" x2="200" y2="35" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+</svg>
